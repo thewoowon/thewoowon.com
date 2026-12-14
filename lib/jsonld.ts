@@ -13,9 +13,9 @@ export function personSchema() {
     sameAs: [
       "https://github.com/thewoowon",
     ],
-    jobTitle: "Frontend / Product Engineer",
+    jobTitle: "Full-stack Engineer",
     description:
-      "금융 앱 광고·리워드, 치과 EMR, 1인 운영 서비스를 만들고 운영해 온 5년 차 프론트엔드 중심 풀스택 개발자입니다.",
+      "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 설계·개발·운영까지 맡아 온 5년 차 풀스택 엔지니어입니다.",
   };
 }
 

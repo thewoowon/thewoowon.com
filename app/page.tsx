@@ -4,16 +4,17 @@ import ProjectCard from "@/components/blocks/ProjectCard";
 import ResearchCard from "@/components/blocks/ResearchCard";
 import SectionHeader from "@/components/blocks/SectionHeader";
 
-// 수치는 이력서·포트폴리오(v4.0.0) 대표 지표와 같게 유지한다.
+// 수치는 포트폴리오 v4.0.2·v4.1.0 대표 지표와 같게 유지한다.
+// 공개 페이지는 두 포지션(Frontend / Product, Forward Deployed)에 공통인 사실만 쓴다.
 const METRICS = [
-  ["1시간", "페이지 광고 적용 공수 (기존 평균 3일)"],
-  ["690만 원", "월 신규 광고 수익 (2026년 5월)"],
+  ["3일 → 1시간", "페이지당 광고 적용 공수 (KB useAd)"],
+  ["995명", "포인토 30일 활성 고객 (2026-12-03)"],
   ["54명", "쿠폰 유실 피해 전원 복원"],
   ["5회", "AI 해커톤 전체 1위 (수상 7회 중)"],
 ];
 
 export default function HomePage() {
-  const projects = getAllPosts("projects").slice(0, 3);
+  const projects = getAllPosts("projects").slice(0, 4);
   const research = getAllPosts("research").slice(0, 3);
 
   return (
@@ -22,21 +23,22 @@ export default function HomePage() {
       <section className="flex flex-col gap-6 pt-12">
         <div className="flex flex-col gap-2">
           <span className="text-xs font-medium uppercase tracking-widest text-muted">
-            우원 · Frontend / Product Engineer
+            우원 · 풀스택 엔지니어 · 경력 5년+
           </span>
           <h1 className="text-4xl font-semibold tracking-tighter text-text-high">
-            만들고, 운영해 온
+            현업의 문제를 정의하고,
             <br />
-            프론트엔드 중심의 풀스택 개발자
+            만들어서 운영까지 맡습니다.
           </h1>
         </div>
 
         <p className="max-w-xl text-sm leading-relaxed text-subtle">
-          KB국민은행 혜택광고팀에서 KB스타뱅킹의 광고·혜택·리워드 화면을
-          맡았습니다. 지면마다 따로 붙이던 광고 연동을 공통 런타임 하나로 묶어,
-          페이지 하나에 평균 3일 걸리던 작업을 1시간 안으로 줄였습니다. 그전에는
-          덴티움에서 치과 EMR을 웹으로 옮겼고, 2025년 4월부터는 스탬프 앱
-          포인토를 혼자 만들어 운영하고 있습니다.
+          금융·의료·제조 현장에서 5년 넘게 개발했습니다. KB국민은행에서는
+          지면마다 따로 붙이던 광고 연동을 공통 런타임 useAd로 묶어 페이지
+          하나에 평균 3일 걸리던 작업을 1시간 안으로 줄였고, AI Chapter 사내
+          과제로 VOC 응답 에이전트 Polaris를 주도했습니다. 덴티움에서는 치과
+          EMR을 웹으로 옮겼고, 2025년 4월부터는 스탬프 서비스 포인토를 혼자
+          만들어 운영하고 있습니다.
         </p>
 
         <div className="flex items-center gap-4">
@@ -47,27 +49,46 @@ export default function HomePage() {
             프로젝트 보기
           </Link>
           <Link
-            href="/about"
+            href="/about#how-i-work"
             className="text-xs text-muted transition-colors hover:text-text"
           >
-            어바웃 →
+            일하는 방식 →
           </Link>
         </div>
       </section>
 
       {/* ─── 대표 성과 스트립 ─── */}
-      <section className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
-        {METRICS.map(([value, label]) => (
-          <div key={label} className="flex flex-col gap-1 bg-bg p-4">
-            <span className="text-2xl font-semibold tracking-tight tabular-nums text-text-high">
-              {value}
-            </span>
-            <span className="text-[11px] leading-snug text-muted">{label}</span>
-          </div>
-        ))}
+      <section className="flex flex-col gap-3">
+        <div className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
+          {METRICS.map(([value, label]) => (
+            <div key={label} className="flex flex-col gap-1 bg-bg p-4">
+              <span className="text-2xl font-semibold tracking-tight tabular-nums text-text-high">
+                {value}
+              </span>
+              <span className="text-[11px] leading-snug text-muted">{label}</span>
+            </div>
+          ))}
+        </div>
+        <p className="text-[11px] leading-relaxed text-muted">
+          KB는 사내 광고 운영 지표(기획·QA·배포를 뺀 순수 개발 공수), 포인토는
+          운영 로그 실측(전화번호 중복 제거, 데모 매장 제외), 수상은 주최 측 발표
+          기준입니다.
+        </p>
       </section>
 
-      {/* ─── Boundary-First (flagship) ─── */}
+      {/* ─── 대표 프로젝트 ─── */}
+      {projects.length > 0 && (
+        <section>
+          <SectionHeader title="대표 프로젝트" href="/projects" />
+          <div className="flex flex-col gap-3">
+            {projects.map((post) => (
+              <ProjectCard key={post.slug} post={post} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* ─── Boundary-First (설계 규격) ─── */}
       <Link
         href="/boundary-first"
         className="group flex flex-col gap-3 rounded-lg border border-hairline bg-raised p-6 transition-colors hover:border-border"
@@ -87,18 +108,6 @@ export default function HomePage() {
           규격 보기 →
         </span>
       </Link>
-
-      {/* ─── 대표 프로젝트 ─── */}
-      {projects.length > 0 && (
-        <section>
-          <SectionHeader title="대표 프로젝트" href="/projects" />
-          <div className="flex flex-col gap-3">
-            {projects.map((post) => (
-              <ProjectCard key={post.slug} post={post} />
-            ))}
-          </div>
-        </section>
-      )}
 
       {/* ─── 연구 ─── */}
       {research.length > 0 && (

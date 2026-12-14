@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ProjectCard from "@/components/blocks/ProjectCard";
+import ResearchCard from "@/components/blocks/ResearchCard";
 import { formatDate } from "@/lib/date";
+import { getAllPosts, type Post } from "@/lib/mdx";
 import { getResume } from "@/lib/resume";
 import { siteConfig } from "@/lib/site";
+import { TRACKS } from "@/lib/tracks";
 import PdfViewer from "./PdfViewer";
 
 interface Props {
@@ -38,6 +42,11 @@ export default async function ResumePage({ params }: Props) {
   if (!entry) notFound();
 
   const pdfHref = `/r/${entry.slug}/pdf`;
+  const track = entry.track ? TRACKS[entry.track] : null;
+  const pick = (posts: Post[], slugs: string[]) =>
+    slugs.flatMap((slug) => posts.filter((post) => post.slug === slug));
+  const trackProjects = track ? pick(getAllPosts("projects"), track.projects) : [];
+  const trackResearch = track ? pick(getAllPosts("research"), track.research) : [];
 
   return (
     <article className="flex flex-col gap-10 pt-8">
@@ -141,6 +150,34 @@ export default async function ResumePage({ params }: Props) {
           PDF 열기 ↗
         </a>
       </div>
+
+      {/* ─── 트랙별 작업 묶음 ─── */}
+      {track && (trackProjects.length > 0 || trackResearch.length > 0) && (
+        <section className="flex flex-col gap-4">
+          <div className="flex flex-col gap-1">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-muted">
+              문서와 같이 볼 작업
+            </h2>
+            <p className="text-sm text-subtle">{track.intro}</p>
+          </div>
+          <div className="flex flex-col gap-3">
+            {trackProjects.map((post) => (
+              <ProjectCard key={post.slug} post={post} />
+            ))}
+            {trackResearch.map((post) => (
+              <ResearchCard key={post.slug} post={post} />
+            ))}
+          </div>
+          {track.howIWork && (
+            <Link
+              href="/about#how-i-work"
+              className="w-fit text-xs text-muted transition-colors hover:text-text"
+            >
+              일하는 방식과 단계별 근거 →
+            </Link>
+          )}
+        </section>
+      )}
 
       {/* ─── 푸터 ─── */}
       <footer className="border-t border-border pt-6 text-xs leading-relaxed text-muted">

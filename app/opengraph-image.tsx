@@ -53,7 +53,7 @@ export default function OgImage() {
               maxWidth: 680,
             }}
           >
-            Frontend / Product Engineer · 프론트엔드 중심 풀스택 · 경력 5년+
+            풀스택 엔지니어 · 문제 정의부터 운영까지 · 경력 5년+
           </span>
         </div>
 

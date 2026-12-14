@@ -4,7 +4,7 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import "katex/dist/katex.min.css";
-import { getPost, getSlugs } from "@/lib/mdx";
+import { PROJECT_STATUS, getPost, getSlugs } from "@/lib/mdx";
 import { formatDate } from "@/lib/date";
 import { projectSchema } from "@/lib/jsonld";
 import { siteConfig } from "@/lib/site";
@@ -66,13 +66,7 @@ export default async function ProjectPage({ params }: Props) {
           {fm.status && (
             <>
               <span>·</span>
-              <span>
-                {fm.status === "shipped"
-                  ? "출시"
-                  : fm.status === "wip"
-                  ? "진행 중"
-                  : "서비스 종료"}
-              </span>
+              <span>{PROJECT_STATUS[fm.status]}</span>
             </>
           )}
         </div>

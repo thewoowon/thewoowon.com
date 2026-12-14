@@ -1,12 +1,6 @@
 import Link from "next/link";
-import { Post } from "@/lib/mdx";
+import { PROJECT_STATUS, Post } from "@/lib/mdx";
 import { formatDateShort } from "@/lib/date";
-
-const STATUS_LABEL: Record<string, string> = {
-  shipped: "출시",
-  wip: "진행 중",
-  archived: "서비스 종료",
-};
 
 export default function ProjectCard({ post }: { post: Post }) {
   const { slug, frontmatter: fm } = post;
@@ -20,7 +14,7 @@ export default function ProjectCard({ post }: { post: Post }) {
           {fm.title}
         </h3>
         <span className="shrink-0 text-xs text-muted">
-          {fm.status ? STATUS_LABEL[fm.status] : ""}
+          {fm.status ? PROJECT_STATUS[fm.status] : ""}
         </span>
       </div>
 
