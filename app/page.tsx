@@ -3,6 +3,7 @@ import { getAllPosts } from "@/lib/mdx";
 import ProjectCard from "@/components/blocks/ProjectCard";
 import ResearchCard from "@/components/blocks/ResearchCard";
 import SectionHeader from "@/components/blocks/SectionHeader";
+import HeroChrome from "@/components/hero/HeroChrome";
 
 // 수치는 포트폴리오 v4.0.2·v4.1.0 대표 지표와 같게 유지한다.
 // 공개 페이지는 두 포지션(Frontend / Product, Forward Deployed)에 공통인 사실만 쓴다.
@@ -19,43 +20,44 @@ export default function HomePage() {
 
   return (
     <div className="flex flex-col gap-20">
-      {/* ─── Hero ─── */}
-      <section className="flex flex-col gap-6 pt-12">
-        <div className="flex flex-col gap-2">
-          <span className="text-xs font-medium uppercase tracking-widest text-muted">
-            우원 · 풀스택 엔지니어 · 경력 5년+
-          </span>
-          <h1 className="text-4xl font-semibold tracking-tighter text-text-high">
-            현업의 문제를 정의하고,
-            <br />
-            만들어서 운영까지 맡습니다.
-          </h1>
-        </div>
+      {/* ─── Hero (리퀴드 크롬 3D는 브라우저에서만 붙는다) ─── */}
+      <HeroChrome>
+        <div className="flex max-w-xl flex-col gap-6">
+          <div className="flex flex-col gap-3">
+            <span className="text-xs font-medium uppercase tracking-widest text-muted">
+              우원 · 풀스택 엔지니어 · 경력 5년+
+            </span>
+            <h1 className="text-[2rem] font-semibold leading-[1.15] tracking-tighter text-text-high sm:text-5xl">
+              현업의 문제를 정의하고,
+              <br />
+              만들어서 운영까지 맡습니다.
+            </h1>
+          </div>
 
-        <p className="max-w-xl text-sm leading-relaxed text-subtle">
-          금융·의료·제조 현장에서 5년 넘게 개발했습니다. KB국민은행에서는
-          지면마다 따로 붙이던 광고 연동을 공통 런타임 useAd로 묶어 페이지
-          하나에 평균 3일 걸리던 작업을 1시간 안으로 줄였고, AI Chapter 사내
-          과제로 VOC 응답 에이전트 Polaris를 주도했습니다. 덴티움에서는 치과
-          EMR을 웹으로 옮겼고, 2025년 4월부터는 스탬프 서비스 포인토를 혼자
-          만들어 운영하고 있습니다.
-        </p>
+          <p className="max-w-md text-sm leading-relaxed text-subtle">
+            금융·의료·제조 현장에서 5년 넘게 개발했습니다. KB국민은행에서는
+            광고 연동을 공통 런타임 useAd로 묶어 페이지 하나에 평균 3일 걸리던
+            작업을 1시간 안으로 줄였고, AI Chapter 사내 과제로 VOC 응답
+            에이전트 Polaris를 주도했습니다. 2025년 4월부터는 스탬프 서비스
+            포인토를 혼자 만들어 운영하고 있습니다.
+          </p>
 
-        <div className="flex items-center gap-4">
-          <Link
-            href="/projects"
-            className="rounded-md bg-surface px-4 py-2 text-xs font-medium text-text transition-colors hover:bg-border hover:text-text-high"
-          >
-            프로젝트 보기
-          </Link>
-          <Link
-            href="/about#how-i-work"
-            className="text-xs text-muted transition-colors hover:text-text"
-          >
-            일하는 방식 →
-          </Link>
+          <div className="flex items-center gap-4">
+            <Link
+              href="/projects"
+              className="rounded-md bg-surface/80 px-4 py-2 text-xs font-medium text-text backdrop-blur transition-colors hover:bg-border hover:text-text-high"
+            >
+              프로젝트 보기
+            </Link>
+            <Link
+              href="/about#how-i-work"
+              className="text-xs text-muted transition-colors hover:text-text"
+            >
+              일하는 방식 →
+            </Link>
+          </div>
         </div>
-      </section>
+      </HeroChrome>
 
       {/* ─── 대표 성과 스트립 ─── */}
       <section className="flex flex-col gap-3">
