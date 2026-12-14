@@ -4,6 +4,7 @@ import ProjectCard from "@/components/blocks/ProjectCard";
 import ResearchCard from "@/components/blocks/ResearchCard";
 import SectionHeader from "@/components/blocks/SectionHeader";
 import HeroChrome from "@/components/hero/HeroChrome";
+import ChromeStage from "@/components/stage/ChromeStage";
 
 // 수치는 포트폴리오 v4.0.2·v4.1.0 대표 지표와 같게 유지한다.
 // 공개 페이지는 두 포지션(Frontend / Product, Forward Deployed)에 공통인 사실만 쓴다.
@@ -20,7 +21,10 @@ export default function HomePage() {
 
   return (
     <div className="flex flex-col gap-20">
-      {/* ─── Hero (리퀴드 크롬 3D는 브라우저에서만 붙는다) ─── */}
+      {/* 페이지 뒤에 고정된 크롬 무대. 아래 data-act 섹션마다 형태가 바뀐다(브라우저에서만). */}
+      <ChromeStage />
+
+      {/* ─── Hero ─── */}
       <HeroChrome>
         <div className="flex max-w-xl flex-col gap-6">
           <div className="flex flex-col gap-3">
@@ -60,7 +64,7 @@ export default function HomePage() {
       </HeroChrome>
 
       {/* ─── 대표 성과 스트립 ─── */}
-      <section className="flex flex-col gap-3">
+      <section data-act="metrics" className="flex flex-col gap-3">
         <div className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
           {METRICS.map(([value, label]) => (
             <div key={label} className="flex flex-col gap-1 bg-bg p-4">
@@ -80,7 +84,7 @@ export default function HomePage() {
 
       {/* ─── 대표 프로젝트 ─── */}
       {projects.length > 0 && (
-        <section>
+        <section data-act="projects">
           <SectionHeader title="대표 프로젝트" href="/projects" />
           <div className="flex flex-col gap-3">
             {projects.map((post) => (
@@ -92,6 +96,7 @@ export default function HomePage() {
 
       {/* ─── Boundary-First (설계 규격) ─── */}
       <Link
+        data-act="boundary"
         href="/boundary-first"
         className="group flex flex-col gap-3 rounded-lg border border-hairline bg-raised p-6 transition-colors hover:border-border"
       >
@@ -113,7 +118,7 @@ export default function HomePage() {
 
       {/* ─── 연구 ─── */}
       {research.length > 0 && (
-        <section>
+        <section data-act="research">
           <SectionHeader title="연구" href="/research" />
           <div className="flex flex-col gap-3">
             {research.map((post) => (
@@ -124,7 +129,7 @@ export default function HomePage() {
       )}
 
       {/* ─── 현재 집중 (Now 티저) ─── */}
-      <section className="border-t border-border pt-10">
+      <section data-act="now" className="border-t border-border pt-10">
         <div className="flex items-start justify-between">
           <div className="flex flex-col gap-2">
             <span className="text-xs font-semibold uppercase tracking-widest text-muted">
