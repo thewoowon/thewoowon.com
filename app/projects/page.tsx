@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
 };
 
-// 포트폴리오 v4.1.0 상태 배지 정의. 상용 운영과 PoC·해커톤을 섞어 보이지 않게 한다.
+// 포트폴리오 v4.1.x 상태 배지 정의. 상용 운영과 PoC·해커톤을 섞어 보이지 않게 한다.
 const STATUS_NOTES: [keyof typeof PROJECT_STATUS, string][] = [
   ["production", "회사 서비스에 배포되어 실제 사용자에게 제공된 것"],
   ["personal", "직접 출시해 운영 중인 서비스 (실사용 로그 있음)"],
@@ -35,7 +35,7 @@ export default function ProjectsPage() {
         </h1>
         <p className="text-sm text-subtle">
           회사 업무와 개인 서비스에서 맡은 일을 문제와 원인, 해결, 결과 순으로
-          적었습니다. 수치는 이력서·포트폴리오와 같은 기준입니다.
+          적었습니다.
         </p>
       </div>
 

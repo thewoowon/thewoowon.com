@@ -6,10 +6,10 @@ import SectionHeader from "@/components/blocks/SectionHeader";
 import HeroChrome from "@/components/hero/HeroChrome";
 import ChromeStage from "@/components/stage/ChromeStage";
 
-// 수치는 포트폴리오 v4.0.2·v4.1.0 대표 지표와 같게 유지한다.
-// 공개 페이지는 두 포지션(Frontend / Product, Forward Deployed)에 공통인 사실만 쓴다.
+// 수치는 포트폴리오 v4.0.x·v4.1.x·v4.2.x 대표 지표와 같게 유지한다.
+// 공개 페이지는 세 포지션(풀스택, FDE, PM)에 공통인 사실만 쓴다.
 const METRICS = [
-  ["3일 → 1시간", "페이지당 광고 적용 공수 (KB useAd)"],
+  ["3일 → 1시간", "페이지당 광고 적용 공수 (useAd)"],
   ["995명", "포인토 30일 활성 고객 (2026-12-03)"],
   ["54명", "쿠폰 유실 피해 전원 복원"],
   ["5회", "AI 해커톤 전체 1위 (수상 7회 중)"],
@@ -39,10 +39,10 @@ export default function HomePage() {
           </div>
 
           <p className="max-w-md text-sm leading-relaxed text-subtle">
-            금융·의료·제조 현장에서 5년 넘게 개발했습니다. KB국민은행에서는
+            금융·의료·제조 현장에서 5년 넘게 개발했습니다. 금융 앱에서는
             광고 연동을 공통 런타임 useAd로 묶어 페이지 하나에 평균 3일 걸리던
-            작업을 1시간 안으로 줄였고, AI Chapter 사내 과제로 VOC 응답
-            에이전트 Polaris를 주도했습니다. 2025년 4월부터는 스탬프 서비스
+            작업을 1시간 안으로 줄였고, 사내 AI 과제로 VOC 응답 에이전트
+            Polaris를 주도했습니다. 2025년 4월부터는 스탬프 서비스
             포인토를 혼자 만들어 운영하고 있습니다.
           </p>
 
@@ -76,8 +76,8 @@ export default function HomePage() {
           ))}
         </div>
         <p className="text-[11px] leading-relaxed text-muted">
-          KB는 사내 광고 운영 지표(기획·QA·배포를 뺀 순수 개발 공수), 포인토는
-          운영 로그 실측(전화번호 중복 제거, 데모 매장 제외), 수상은 주최 측 발표
+          광고 공수는 기획·QA·배포를 뺀 페이지 1개의 개발 시간, 포인토는 운영
+          로그 실측(전화번호 중복 제거, 데모 매장 제외), 수상은 주최 측 발표
           기준입니다.
         </p>
       </section>

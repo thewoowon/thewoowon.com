@@ -7,7 +7,7 @@ const CONTENT_ROOT = path.join(process.cwd(), "content");
 export type ContentType = "projects" | "research";
 
 /**
- * 프로젝트 상태. 포트폴리오(v4.1.0) 상태 배지와 같은 분류를 쓴다.
+ * 프로젝트 상태. 포트폴리오(v4.1.x) 상태 배지와 같은 분류를 쓴다.
  * 상용 운영과 PoC·연구·해커톤을 섞어 보이지 않게 하는 것이 목적이다.
  */
 export const PROJECT_STATUS = {

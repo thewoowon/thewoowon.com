@@ -173,7 +173,7 @@ export default async function ResumePage({ params }: Props) {
               href="/about#how-i-work"
               className="w-fit text-xs text-muted transition-colors hover:text-text"
             >
-              일하는 방식과 단계별 근거 →
+              일하는 방식 →
             </Link>
           )}
         </section>

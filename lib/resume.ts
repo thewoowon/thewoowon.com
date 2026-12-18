@@ -20,14 +20,14 @@
  *     "pathname": "resume/acme.pdf",       // private blob 경로 (또는 "url": "https://…")
  *     "filename": "우원_이력서.pdf",        // (선택) 받는 사람에게 보일 파일명
  *     "updated":  "2026-08-02",            // (선택)
- *     "track":    "fde",                    // (선택) "frontend" | "fde" — lib/tracks.ts의 작업 묶음을 붙인다
+ *     "track":    "fde",                    // (선택) "fullstack" | "fde" | "pm" — lib/tracks.ts의 작업 묶음을 붙인다
  *     "extras":   [{ "label": "포트폴리오", "pathname": "…", "filename": "…pdf" }]
  *   }]
  *
  * 회사를 추가/수정할 땐 코드가 아니라 환경변수만 바꾸면 된다(재배포 불필요).
  */
 
-import { isTrack, type Track } from "./tracks";
+import { toTrack, type Track } from "./tracks";
 
 /** 문서의 출처 — private blob의 pathname이거나, 직접 가리키는 URL. */
 export type ResumeSource =
@@ -127,7 +127,7 @@ function normalize(raw: unknown): ResumeEntry | null {
     source,
     filename: typeof r.filename === "string" ? r.filename : DEFAULT_FILENAME,
     updated: typeof r.updated === "string" ? r.updated : undefined,
-    track: isTrack(r.track) ? r.track : undefined,
+    track: toTrack(r.track),
     extras: normalizeExtras(r.extras),
   };
 }

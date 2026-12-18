@@ -49,3 +49,5 @@ VAR_PAPER_DRAFT.md
 WRITING_BACKLOG.md
 # KB useAd reference code (not for the public repo)
 useAd/
+# resume version folders (sources, PDFs, build scripts)
+/v[0-9]*/

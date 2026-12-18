@@ -97,10 +97,10 @@ export default function HeroLab() {
               </h1>
             </div>
             <p className="max-w-md text-sm leading-relaxed text-subtle">
-              금융·의료·제조 현장에서 5년 넘게 개발했습니다. KB국민은행에서는
+              금융·의료·제조 현장에서 5년 넘게 개발했습니다. 금융 앱에서는
               광고 연동을 공통 런타임 useAd로 묶어 페이지 하나에 평균 3일 걸리던
-              작업을 1시간 안으로 줄였고, AI Chapter 사내 과제로 VOC 응답
-              에이전트 Polaris를 주도했습니다.
+              작업을 1시간 안으로 줄였고, 사내 AI 과제로 VOC 응답 에이전트
+              Polaris를 주도했습니다.
             </p>
             <div className="flex items-center gap-4">
               <Link
