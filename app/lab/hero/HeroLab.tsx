@@ -97,10 +97,11 @@ export default function HeroLab() {
               </h1>
             </div>
             <p className="max-w-md text-sm leading-relaxed text-subtle">
-              금융·의료·제조 현장에서 5년 넘게 개발했습니다. 금융 앱에서는
-              광고 연동을 공통 런타임 useAd로 묶어 페이지 하나에 평균 3일 걸리던
-              작업을 1시간 안으로 줄였고, 사내 AI 과제로 VOC 응답 에이전트
-              Polaris를 주도했습니다.
+              금융·의료·제조 분야에서 현업의 업무를 분석해 시스템으로 옮겨
+              왔습니다. 금융 앱에서는 지면마다 따로 구현하던 광고 연동을 공통
+              런타임 useAd로 통합했고, 사내 AI 과제로 VOC 응답 에이전트
+              Polaris를 주도해 현장 시연까지 진행했습니다. 회사 밖에서는 스탬프
+              서비스 포인토를 1인으로 기획·개발·운영합니다.
             </p>
             <div className="flex items-center gap-4">
               <Link
