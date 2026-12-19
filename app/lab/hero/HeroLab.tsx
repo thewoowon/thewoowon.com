@@ -101,7 +101,7 @@ export default function HeroLab() {
               왔습니다. 금융 앱에서는 지면마다 따로 구현하던 광고 연동을 공통
               런타임 useAd로 통합했고, 사내 AI 과제로 VOC 응답 에이전트
               Polaris를 주도해 현장 시연까지 진행했습니다. 회사 밖에서는 스탬프
-              서비스 포인토를 1인으로 기획·개발·운영합니다.
+              서비스 포인토를 운영하고 있습니다.
             </p>
             <div className="flex items-center gap-4">
               <Link

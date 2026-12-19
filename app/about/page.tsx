@@ -159,7 +159,7 @@ export default function AboutPage() {
             두 개로 나눠 SQL로 검증해 해결했습니다.
           </p>
           <p>
-            회사 밖에서는 스탬프 서비스 포인토를 1인으로 기획·개발·운영합니다.
+            회사 밖에서는 스탬프 서비스 포인토를 운영하고 있습니다.
             연구로는 석사 학위논문(FINRCA)에서 금융 리스크 파이프라인의 원인
             분석을 다뤘고, 금융 AI 에이전트 감독 논문으로 WAIFC Young Academic
             Award 2026 2nd Place를 받았습니다.
