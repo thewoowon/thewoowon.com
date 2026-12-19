@@ -104,9 +104,9 @@ export default function BoundaryFirstPage() {
         <ol className="flex flex-col gap-8">
           <Prop n="1" statement="화면은 결과이고, 경계는 원인이다.">
             <p className="text-sm leading-relaxed text-subtle">
-              화면에는 이미 다른 곳에서 내린 결정이 깔려 있다. 데이터는 어디서
+              화면에는 이미 다른 곳에서 내린 결정이 반영돼 있다. 데이터는 어디서
               오는지, 상태는 누가 가지는지, 실패하면 무엇을 보여 주는지. 이 결정을
-              화면마다 그때그때 내리면 같은 고민을 화면 수만큼 반복하고, 코드는
+              화면마다 따로 내리면 같은 고민을 화면 수만큼 반복하고, 코드는
               점점 제각각이 된다.
             </p>
           </Prop>
@@ -134,7 +134,7 @@ export default function BoundaryFirstPage() {
             </pre>
             <p className="text-sm leading-relaxed text-subtle">
               순환이 생기면 &ldquo;한 곳만 고치면 된다&rdquo;는 전제가 무너진다.
-              낮은 계층은 높은 계층을 가져다 쓰지 않는다. 둘 중 하나라도 어기면{" "}
+              낮은 계층은 높은 계층을 참조하지 않는다. 둘 중 하나라도 어기면{" "}
               <code className="rounded bg-surface px-1 py-0.5 font-mono text-xs text-text">
                 check:arch
               </code>
@@ -222,7 +222,7 @@ export default function BoundaryFirstPage() {
           </div>
           <p className="text-xs leading-relaxed text-muted">
             import는 위에서 아래로만 흐른다. 앱에 가까운 위쪽 계층은 아래 계층을
-            가져다 쓸 수 있지만, 아래 계층은 위를 참조하지 않는다.{" "}
+            참조할 수 있지만, 아래 계층은 위를 참조하지 않는다.{" "}
             <code className="rounded bg-surface px-1 py-0.5 text-text">shared</code>
             는 도메인 코드를 모른다.
           </p>
@@ -261,7 +261,7 @@ export default function BoundaryFirstPage() {
       <section className="flex flex-col gap-4 border-t border-border pt-8">
         <p className="max-w-xl text-sm leading-relaxed text-subtle">
           따로 실행할 수 있는 스타터 템플릿 세 개와 아키텍처 검증기를 저장소에
-          공개했다. 데모 도메인은 일부러 심심하게 골랐다. 보여 주려는 건 기능보다
+          공개했다. 데모 도메인은 일부러 단순하게 골랐다. 보여 주려는 것은 기능보다
           경계다.
         </p>
         <div className="flex flex-col gap-2">

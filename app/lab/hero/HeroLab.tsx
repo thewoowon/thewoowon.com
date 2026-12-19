@@ -93,7 +93,7 @@ export default function HeroLab() {
               <h1 className="text-[2rem] font-semibold leading-[1.15] tracking-tighter text-text-high sm:text-5xl">
                 현업의 문제를 정의하고,
                 <br />
-                만들어서 운영까지 맡습니다.
+                설계부터 운영까지 맡습니다.
               </h1>
             </div>
             <p className="max-w-md text-sm leading-relaxed text-subtle">

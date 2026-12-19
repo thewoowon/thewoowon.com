@@ -27,8 +27,8 @@ export default function ResearchPage() {
         </h1>
         <p className="max-w-xl text-sm leading-relaxed text-subtle">
           금융을 주제로 쓴 논문과 연구입니다. 리스크 수치가 어느 단계에서
-          틀어졌는지, AI 에이전트가 무엇을 보고 무엇을 실행했는지처럼{" "}
-          <span className="text-text">나중에 되짚을 수 있게 만드는 방법</span>을
+          어긋났는지, AI 에이전트가 무엇을 보고 무엇을 실행했는지처럼{" "}
+          <span className="text-text">사후에 추적할 수 있게 하는 방법</span>을
           주로 다뤘습니다.
         </p>
       </div>

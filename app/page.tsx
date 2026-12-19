@@ -34,7 +34,7 @@ export default function HomePage() {
             <h1 className="text-[2rem] font-semibold leading-[1.15] tracking-tighter text-text-high sm:text-5xl">
               현업의 문제를 정의하고,
               <br />
-              만들어서 운영까지 맡습니다.
+              설계부터 운영까지 맡습니다.
             </h1>
           </div>
 
@@ -43,7 +43,7 @@ export default function HomePage() {
             광고 연동을 공통 런타임 useAd로 묶어 페이지 하나에 평균 3일 걸리던
             작업을 1시간 안으로 줄였고, 사내 AI 과제로 VOC 응답 에이전트
             Polaris를 주도했습니다. 2025년 4월부터는 스탬프 서비스
-            포인토를 혼자 만들어 운영하고 있습니다.
+            포인토를 1인으로 기획·개발해 운영하고 있습니다.
           </p>
 
           <div className="flex items-center gap-4">
