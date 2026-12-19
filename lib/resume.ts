@@ -20,7 +20,7 @@
  *     "pathname": "resume/acme.pdf",       // private blob 경로 (또는 "url": "https://…")
  *     "filename": "우원_이력서.pdf",        // (선택) 받는 사람에게 보일 파일명
  *     "updated":  "2026-08-02",            // (선택)
- *     "track":    "fde",                    // (선택) "fullstack" | "fde" | "pm" — lib/tracks.ts의 작업 묶음을 붙인다
+ *     "track":    "fde",                    // (선택) "software" | "fde" | "pm" — lib/tracks.ts의 작업 묶음을 붙인다
  *     "extras":   [{ "label": "포트폴리오", "pathname": "…", "filename": "…pdf" }]
  *   }]
  *

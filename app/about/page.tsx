@@ -3,18 +3,18 @@ import Link from "next/link";
 import { siteConfig } from "@/lib/site";
 
 // 모든 사실(기간·수치·수상)은 이력서·포트폴리오·경력기술서와 같게 유지한다.
-// 기준 문서: v4.0.x(풀스택), v4.1.x(FDE), v4.2.x(PM).
+// 기준 문서: v4.0.x(소프트웨어 엔지니어), v4.1.x(FDE), v4.2.x(PM).
 // 공개 페이지는 세 포지션에 공통인 사실만 쓰고, 포지션 이름과 회사명은 쓰지 않는다.
 
 export const metadata: Metadata = {
   title: "어바웃",
   description:
-    "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 운영까지 맡아 온 풀스택 엔지니어 우원의 일하는 방식·경력·연구·수상.",
+    "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 운영까지 맡아 온 소프트웨어 엔지니어 우원의 일하는 방식·경력·연구·수상.",
   alternates: { canonical: `${siteConfig.url}/about` },
   openGraph: {
     title: `어바웃 — ${siteConfig.name}`,
     description:
-      "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 운영까지 맡아 온 풀스택 엔지니어 우원.",
+      "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 운영까지 맡아 온 소프트웨어 엔지니어 우원.",
     url: `${siteConfig.url}/about`,
   },
 };
@@ -63,16 +63,12 @@ const CAREER = [
   },
 ];
 
+// 학교명은 공개 페이지에 쓰지 않는다.
 const EDUCATION = [
   {
-    period: "2023.09 – 2026.08",
-    school: "한양대학교 공학대학원",
-    detail: "컴퓨터공학 석사 · 학위논문 FINRCA",
-  },
-  {
-    period: "2013.03 – 2021.02",
-    school: "국립부경대학교",
-    detail: "융합디스플레이공학 학사",
+    period: "2026.08",
+    school: "컴퓨터공학 석사 졸업",
+    detail: "학위논문 FINRCA",
   },
 ];
 
@@ -94,7 +90,7 @@ const RESEARCH = [
   },
   {
     title: "지방정부 주도 관계금융 기반 사회연대경제 지원 모델 설계",
-    note: "2026 사회연대경제 연구 공모전 제출 · 개인 연구",
+    note: "2026 「사회연대경제연구」 · 개인 연구",
     href: "/research/social-solidarity-economy",
   },
 ];
@@ -140,7 +136,7 @@ export default function AboutPage() {
       {/* ─── 인트로 ─── */}
       <section className="flex flex-col gap-4">
         <span className="text-xs font-medium uppercase tracking-widest text-muted">
-          우원 · 풀스택 엔지니어 · 경력 5년+
+          우원 · 소프트웨어 엔지니어 · 경력 5년+
         </span>
         <h1 className="text-3xl font-semibold tracking-tighter text-text-high">
           금융·의료·제조 현장과

@@ -13,9 +13,9 @@ export function personSchema() {
     sameAs: [
       "https://github.com/thewoowon",
     ],
-    jobTitle: "Full-stack Engineer",
+    jobTitle: "Software Engineer",
     description:
-      "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 설계·개발·운영까지 맡아 온 5년 차 풀스택 엔지니어입니다.",
+      "금융·의료·제조 현장과 1인 운영 서비스에서 문제 정의부터 설계·개발·운영까지 맡아 온 5년 차 소프트웨어 엔지니어입니다.",
   };
 }
 

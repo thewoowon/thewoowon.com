@@ -5,12 +5,12 @@
  * `/r/[slug]`에서만 한다. 매니페스트 항목에 `"track"`을 넣으면 그 트랙의
  * 작업 목록이 PDF 아래에 붙는다.
  *
- * - fullstack: v4.0.x 문서 (풀스택 · Frontend / Product Engineer)
+ * - software: v4.0.x 문서 (소프트웨어 엔지니어)
  * - fde:       v4.1.x 문서 (Forward Deployed Engineer)
  * - pm:        v4.2.x 문서 (Technical / AX Product Manager)
  */
 
-export type Track = "fullstack" | "fde" | "pm";
+export type Track = "software" | "fde" | "pm";
 
 export interface TrackConfig {
   /** 포지션명 */
@@ -26,8 +26,8 @@ export interface TrackConfig {
 }
 
 export const TRACKS: Record<Track, TrackConfig> = {
-  fullstack: {
-    label: "Full-stack Engineer",
+  software: {
+    label: "Software Engineer",
     intro: "문서에 적은 사례를 원인 진단과 구조도까지 풀어 둔 페이지입니다.",
     projects: ["ad-runtime", "pointo", "magambel", "cloud-emr"],
     research: [],
@@ -51,8 +51,8 @@ export const TRACKS: Record<Track, TrackConfig> = {
   },
 };
 
-/** 예전 매니페스트의 "frontend"는 지금의 "fullstack"으로 읽는다. */
+/** 예전 매니페스트의 "frontend"·"fullstack"은 지금의 "software"로 읽는다. */
 export function toTrack(value: unknown): Track | undefined {
-  if (value === "frontend") return "fullstack";
-  return value === "fullstack" || value === "fde" || value === "pm" ? value : undefined;
+  if (value === "frontend" || value === "fullstack") return "software";
+  return value === "software" || value === "fde" || value === "pm" ? value : undefined;
 }

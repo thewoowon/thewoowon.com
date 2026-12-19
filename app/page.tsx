@@ -7,7 +7,7 @@ import HeroChrome from "@/components/hero/HeroChrome";
 import ChromeStage from "@/components/stage/ChromeStage";
 
 // 수치는 포트폴리오 v4.0.x·v4.1.x·v4.2.x 대표 지표와 같게 유지한다.
-// 공개 페이지는 세 포지션(풀스택, FDE, PM)에 공통인 사실만 쓴다.
+// 공개 페이지는 세 포지션(소프트웨어 엔지니어, FDE, PM)에 공통인 사실만 쓴다.
 const METRICS = [
   ["3일 → 1시간", "페이지당 광고 적용 공수 (useAd)"],
   ["995명", "포인토 30일 활성 고객 (2026-12-03)"],
@@ -29,7 +29,7 @@ export default function HomePage() {
         <div className="flex max-w-xl flex-col gap-6">
           <div className="flex flex-col gap-3">
             <span className="text-xs font-medium uppercase tracking-widest text-muted">
-              우원 · 풀스택 엔지니어 · 경력 5년+
+              우원 · 소프트웨어 엔지니어 · 경력 5년+
             </span>
             <h1 className="text-[2rem] font-semibold leading-[1.15] tracking-tighter text-text-high sm:text-5xl">
               현업의 문제를 정의하고,
@@ -109,7 +109,7 @@ export default function HomePage() {
         <p className="max-w-lg text-sm leading-relaxed text-subtle">
           라우팅·상태·도메인·통합·실패·런타임의 경계부터 정하는 프론트엔드 설계
           규격입니다. React·Next.js·React Native에 함께 쓰고, 규칙은 아키텍처
-          검증기로 강제합니다.
+          검증기가 지킵니다.
         </p>
         <span className="text-xs text-muted transition-colors group-hover:text-text">
           규격 보기 →

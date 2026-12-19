@@ -53,7 +53,7 @@ export default function OgImage() {
               maxWidth: 680,
             }}
           >
-            풀스택 엔지니어 · 문제 정의부터 운영까지 · 경력 5년+
+            소프트웨어 엔지니어 · 문제 정의부터 운영까지 · 경력 5년+
           </span>
         </div>
 

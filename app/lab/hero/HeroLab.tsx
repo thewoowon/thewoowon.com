@@ -88,7 +88,7 @@ export default function HeroLab() {
           <div className="pointer-events-auto flex max-w-xl flex-col gap-6">
             <div className="flex flex-col gap-3">
               <span className="text-xs font-medium uppercase tracking-widest text-muted">
-                우원 · 풀스택 엔지니어 · 경력 5년+
+                우원 · 소프트웨어 엔지니어 · 경력 5년+
               </span>
               <h1 className="text-[2rem] font-semibold leading-[1.15] tracking-tighter text-text-high sm:text-5xl">
                 현업의 문제를 정의하고,
